@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "target": "esnext",
+    "moduleResolution": "nodenext", // Adicione esta linha
+    "esModuleInterop": true,         // Adicione esta linha
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": false,   // Mude para false para não te obrigar a usar 'import type' em tudo
+    "strict": true
+  }
+}
